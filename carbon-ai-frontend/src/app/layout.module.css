@@ -1,0 +1,43 @@
+.appContainer {
+    display: flex;
+    min-height: 100vh;
+    background: var(--color-bg);
+}
+
+.mainContent {
+    flex: 1;
+    margin-left: 280px;
+    display: flex;
+    flex-direction: column;
+    transition: margin-left var(--transition-normal);
+    min-height: 100vh;
+}
+
+.mainContentExpanded {
+    margin-left: 80px;
+}
+
+.demoControlsWrapper {
+    padding: var(--spacing-xl);
+    border-bottom: 1px solid var(--color-border);
+    background: var(--color-bg-secondary);
+}
+
+.contentArea {
+    flex: 1;
+    padding: var(--spacing-xl);
+    overflow-y: auto;
+    max-width: var(--max-content-width);
+    width: 100%;
+    margin: 0 auto;
+}
+
+@media (max-width: 1024px) {
+    .mainContent {
+        margin-left: 0;
+    }
+
+    .contentArea {
+        padding: var(--spacing-lg);
+    }
+}
